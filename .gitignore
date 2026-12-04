@@ -1,0 +1,31 @@
+# Python
+pycache/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.*
+.venv/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+
+# Archives and backups
+*.tar.gz
+*.zip
+*.bak
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
