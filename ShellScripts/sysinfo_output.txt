@@ -1,0 +1,23 @@
+------------------------------------------------------------
+SYSTEM INFORMATION REPORT
+Student : Abhinav Pal
+Roll No : 2601010114
+Date    : 05 December 2026, 09:28:16 IST
+Host    : abhinavpal (Darwin)
+------------------------------------------------------------
+CPU MODEL
+Apple M4
+CPU CORES: 10
+------------------------------------------------------------
+MEMORY USAGE
+                total       used       free    available
+Mem:            16.0G       8.8G       7.2G         7.2G
+------------------------------------------------------------
+TOP 3 PROCESSES BY CPU USAGE
+CPU%   PID      COMMAND
+ 13.3  1350 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+  6.7   413 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  5.7   449 /usr/libexec/trustd
+------------------------------------------------------------
+Report generated successfully.
+------------------------------------------------------------
