@@ -1,0 +1,155 @@
+DeveloperPortfolio — Linux/Unix Command Outputs
+Host: abhinavpal | User: rakeshkumar | Date: Fri Dec  4 22:55:04 IST 2026
+
+NOTE: This workstation runs macOS (Darwin). Linux-only utilities such as
+      lscpu, free -h, and lsblk are replaced by their native macOS
+      equivalents. The requested commands that are portable are shown as-is.
+
+===== uname -a =====
+Darwin abhinavpal 27.0.0 Darwin Kernel Version 27.0.0: Tue Aug 11 21:02:57 PDT 2026; root:xnu-13432.1.9~1/RELEASE_ARM64_T8132 arm64
+
+===== ls -la ~ =====
+total 216
+drwxr-x---+ 45 rakeshkumar  staff   1440  4 Dec 22:52 .
+drwxr-xr-x   5 root         admin    160 26 Sep 15:22 ..
+drwxr-xr-x@  6 rakeshkumar  staff    192 26 Nov 20:10 .cache
+-r--------   1 rakeshkumar  staff      7 18 Oct  2025 .CFUserTextEncoding
+drwxr-xr-x@  5 rakeshkumar  staff    160 28 Nov 14:11 .config
+drwx------@  5 rakeshkumar  staff    160  4 Sep 10:53 .copilot
+-rw-r--r--@  1 rakeshkumar  staff  32772  4 Dec 21:44 .DS_Store
+drwxr-xr-x@ 10 rakeshkumar  staff    320 28 Nov 13:15 .gemini
+-rw-r--r--   1 rakeshkumar  staff    289  4 Dec 21:26 .gitconfig
+drwx------   3 rakeshkumar  staff     96 29 Oct 16:19 .homebrew
+drwxr-xr-x   3 rakeshkumar  staff     96  9 Sep 20:34 .idlerc
+drwxr-xr-x@  5 rakeshkumar  staff    160 24 Oct 20:02 .local
+drwxr-xr-x@  5 rakeshkumar  staff    160 30 Nov 20:51 .npm
+drwxr-xr-x   4 rakeshkumar  staff    128 28 Oct 10:28 .npm-global
+-rw-------   1 rakeshkumar  staff     21 28 Oct 10:28 .npmrc
+drwxr-xr-x   3 rakeshkumar  staff     96 27 Oct 18:26 .opencode
+-rw-r--r--@  1 rakeshkumar  staff      4  4 Dec 22:33 .oplus_controlService_pid_flag
+-rw-r--r--@  1 root         staff      3  4 Dec 22:33 .oplus_devicespace_pid_flag
+drwxr-xr-x@  3 rakeshkumar  staff     96  9 Sep 20:03 .sonar
+drwxr-xr-x@  7 rakeshkumar  staff    224  2 Dec 23:13 .sonarlint
+drwx------+  3 rakeshkumar  staff     96  2 Dec 22:51 .Trash
+-rw-------   1 rakeshkumar  staff   1925  1 Nov 15:18 .viminfo
+drwxr-xr-x@  5 rakeshkumar  staff    160  9 Jul 15:12 .vscode
+drwxr-xr-x@  3 rakeshkumar  staff     96  9 Jul 15:12 .vscode-shared
+-rw-r--r--   1 rakeshkumar  staff    255 28 Oct 10:50 .zprofile
+-rw-------   1 rakeshkumar  staff  28424  2 Dec 23:32 .zsh_history
+drwx------  35 rakeshkumar  staff   1120  4 Dec 21:50 .zsh_sessions
+-rw-r--r--   1 rakeshkumar  staff    419 22 Nov 20:03 .zshrc
+-rw-r--r--   1 rakeshkumar  staff  12288 24 Oct  2025 .zshrc.swp
+drwx------@  5 rakeshkumar  staff    160  6 Nov 19:40 Applications
+drwxr-xr-x   3 rakeshkumar  staff     96 21 Nov 15:03 cse103_lab
+drwx------@ 39 rakeshkumar  staff   1248  4 Dec 22:26 Desktop
+drwxr-xr-x   7 rakeshkumar  staff    224  4 Dec 22:13 developer-portfolio
+drwxr-xr-x  10 rakeshkumar  staff    320  4 Dec 22:53 DeveloperPortfolio
+drwx------@  8 rakeshkumar  staff    256  3 Dec 22:22 Documents
+drwx------@ 69 rakeshkumar  staff   2208  4 Dec 22:27 Downloads
+drwxr-xr-x   6 rakeshkumar  staff    192  1 Nov 20:58 gemini-4-carbon-boards
+drwx------@ 97 rakeshkumar  staff   3104  1 Nov 19:16 Library
+drwx------   7 rakeshkumar  staff    224  7 Aug 15:32 Movies
+drwx------+  7 rakeshkumar  staff    224  7 Aug 15:32 Music
+drwx------+ 11 rakeshkumar  staff    352 31 Jan  2026 Pictures
+drwxr-xr-x+  7 rakeshkumar  staff    224 28 Nov 14:13 Public
+drwxr-xr-x@ 16 rakeshkumar  staff    512  6 Nov 23:24 shots
+drwxr-xr-x@ 10 rakeshkumar  staff    320 28 Nov 08:02 src
+drwxr-xr-x  12 rakeshkumar  staff    384 30 Nov 21:05 untitled folder
+
+===== ps aux | head -10 =====
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+rakeshkumar        748 220.7  1.5 489390896 244720   ??  R     8:13PM   1:52.39 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+rakeshkumar       2772  18.0  0.6 489418624 107904   ??  S     8:56PM  11:07.01 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+rakeshkumar       2789  17.8  2.2 499092832 370368 s000  S+    8:56PM   5:26.83 opencode
+rakeshkumar       2793  11.3  5.4 494948112 901792   ??  Ss    8:56PM   3:21.13 /Users/rakeshkumar/.opencode/bin/opencode serve --service
+root               380   2.8  0.2 488875840  29264   ??  Ss    8:13PM   0:05.81 /usr/libexec/xprotectd
+root               392   2.5  0.1 488843952  14912   ??  Ss    8:13PM   0:13.63 /usr/libexec/dasd
+root               416   2.4  0.1 488860192  21856   ??  Ss    8:13PM   1:39.19 /usr/libexec/runningboardd
+rakeshkumar       8691   2.2  0.0 488786000   2720   ??  S    10:55PM   0:00.01 /bin/zsh +o nomatch -c cd ~/DeveloperPortfolio && {\012  echo "DeveloperPortfolio — Linux/Unix Command Outputs"\012  echo "Host: $(hostname) | User: $(whoami) | Date: $(date)"\012  echo\012  echo "NOTE: This workstation runs macOS (Darwin). Linux-only utilities such as"\012  echo "      lscpu, free -h, and lsblk are replaced by their native macOS"\012  echo "      equivalents. The requested commands that are portable are shown as-is."\012  echo\012  echo "===== uname -a ====="\012  uname -a\012  echo\012  echo "===== ls -la ~ ====="\012  ls -la ~\012  echo\012  echo "===== ps aux | head -10 ====="\012  ps aux | head -10\012  echo\012  echo "===== df -h ====="\012  df -h\012  echo\012  echo "===== free -h (Linux-only) — macOS memory equivalent: vm_stat ====="\012  vm_stat\012  echo\012  echo "===== top -l 1 -s 0 | grep PhysMem ====="\012  top -l 1 -s 0 | grep PhysMem\012  echo\012  echo "===== free -h style summary (computed from vm_stat and hw.memsize) ====="\012  python3 - <<'PY'\012import subprocess, re\012total = int(subprocess.check_output(['sysctl','-n','hw.memsize']).strip())\012out = subprocess.check_output(['vm_stat']).decode()\012page = int(re.search(r'page size of (\d+) bytes', out).group(1))\012def pages(label):\012    m = re.search(rf'{label}:\s+(\d+)', out)\012    return int(m.group(1)) if m else 0\012avail = (pages('Pages free') + pages('Pages inactive') + pages('Pages speculative') + pages('Pages purgeable')) * page\012used = total - avail\012def g(b): return f"{b/2**30:.1f}Gi"\012print(f"{'':14s}{'total':>10s}{'used':>10s}{'free':>10s}{'available':>12s}")\012print(f"{'Mem:':14s}{g(total):>10s}{g(used):>10s}{g(avail):>10s}{g(avail):>12s}")\012print(f"{'Swap:':14s}{'0B':>10s}{'0B':>10s}{'0B':>10s}{'0B':>12s}")\012PY\012  echo\012  echo "===== lscpu (Linux-only) — macOS CPU equivalent: sysctl + system_profiler ====="\012  sysctl -n machdep.cpu.brand_string\012  echo "CPU cores: $(sysctl -n hw.ncpu)"\012  system_profiler SPHardwareDataType | sed -n '/Hardware Overview:/,/Serial Number/p'\012  echo\012  echo "===== lsblk (Linux-only) — macOS storage equivalent: diskutil list ====="\012  diskutil list\012  echo\012  echo "===== sw_vers ====="\012  sw_vers\012} > Linux/commands_output.txt\012wc -l Linux/commands_output.txt; sed -n '1,45p' Linux/commands_output.txt
+_driverkit         532   1.4  0.0 488719808   3232   ??  Ss    8:13PM   3:01.13 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers com.apple.driverkit.AppleUserHIDDrivers 0x100000e58 com.apple.AppleUserHIDDrivers
+
+===== df -h =====
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    13Gi   155Gi     8%    484k  1.6G    0%   /
+devfs            200Ki   200Ki     0Bi   100%     695     0  100%   /dev
+/dev/disk3s6     228Gi    20Ki   155Gi     1%       0  1.6G    0%   /System/Volumes/VM
+/dev/disk3s2     228Gi    10Gi   155Gi     7%    1.1k  1.6G    0%   /System/Volumes/Preboot
+/dev/disk3s4     228Gi    81Mi   155Gi     1%     110  1.6G    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   481Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   6.0Mi   481Mi     2%      32  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   2.5Mi   481Mi     1%      93  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     228Gi    49Gi   155Gi    24%    421k  1.6G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+
+===== free -h (Linux-only) — macOS memory equivalent: vm_stat =====
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     6285.
+Pages active:                                 354299.
+Pages inactive:                               355441.
+Pages speculative:                               411.
+Pages throttled:                                   0.
+Pages wired down:                              91205.
+Pages purgeable:                               30508.
+"Translation faults":                       25785427.
+Pages copy-on-write:                          797108.
+Pages zero filled:                          31008966.
+Pages reactivated:                           1988931.
+Pages purged:                                1528555.
+File-backed pages:                            261364.
+Anonymous pages:                              448787.
+Pages stored in compressor:                   461987.
+Pages occupied by compressor:                 202230.
+Decompressions:                               818604.
+Compressions:                                1617406.
+Pageins:                                     1639881.
+Pageouts:                                        410.
+Swapins:                                           0.
+Swapouts:                                          0.
+
+===== top -l 1 -s 0 | grep PhysMem =====
+PhysMem: 15G used (1362M wired, 3160M compressor), 100M unused.
+
+===== free -h style summary (computed from vm_stat and hw.memsize) =====
+                   total      used      free   available
+Mem:              16.0Gi    10.0Gi     6.0Gi       6.0Gi
+Swap:                 0B        0B        0B          0B
+
+===== lscpu (Linux-only) — macOS CPU equivalent: sysctl + system_profiler =====
+Apple M4
+CPU cores: 10
+    Hardware Overview:
+
+      Model Name: MacBook Air
+      Model Identifier: Mac16,12
+      Model Number: MW0W3HN/A
+      Chip: Apple M4
+      Total Number of Cores: 10 (4 Performance and 6 Efficiency)
+      Memory: 16 GB
+      System Firmware Version: 20457.1.29
+      OS Loader Version: 20457.1.29
+      Serial Number (system): D1HY9907RN
+
+===== lsblk (Linux-only) — macOS storage equivalent: diskutil list =====
+/dev/disk0 (internal, physical):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      GUID_partition_scheme                        *251.0 GB   disk0
+   1:             Apple_APFS_ISC Container disk1         524.3 MB   disk0s1
+   2:                 Apple_APFS Container disk3         245.1 GB   disk0s2
+   3:        Apple_APFS_Recovery Container disk2         5.4 GB     disk0s3
+
+/dev/disk3 (synthesized):
+   #:                       TYPE NAME                    SIZE       IDENTIFIER
+   0:      APFS Container Scheme -                      +245.1 GB   disk3
+                                 Physical Store disk0s2
+   1:                APFS Volume Macintosh HD            13.7 GB    disk3s1
+   2:              APFS Snapshot com.apple.os.update-... 13.7 GB    disk3s1s1
+   3:                APFS Volume Preboot                 10.9 GB    disk3s2
+   4:                APFS Volume Recovery                1.5 GB     disk3s3
+   5:                APFS Volume Data                    52.1 GB    disk3s5
+   6:                APFS Volume VM                      20.5 KB    disk3s6
+
+
+===== sw_vers =====
+ProductName:		macOS
+ProductVersion:		27.0
+BuildVersion:		26A428
