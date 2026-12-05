@@ -1,0 +1,53 @@
+DeveloperPortfolio — API Interaction Commands
+Author: Abhinav Pal (Roll No. 2601010114)
+Date: 5 December 2026
+
+================================================================================
+B1. FETCH GITHUB PROFILE
+================================================================================
+$ curl -sS https://api.github.com/users/Abhinav-Pal-3005 \
+    -o API/github_profile.json
+
+$ jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' \
+    API/github_profile.json
+{
+  "name": "Abhinav Pal",
+  "repos": 5,
+  "followers": 0,
+  "joined": "2026-07-29T08:55:55Z"
+}
+
+================================================================================
+B2. FETCH JSONPLACEHOLDER POSTS
+================================================================================
+$ curl -sS https://jsonplaceholder.typicode.com/posts \
+    -o API/sample_posts.json
+
+$ jq length API/sample_posts.json
+100
+
+$ jq '.[0]' API/sample_posts.json
+{
+  "userId": 1,
+  "id": 1,
+  "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+}
+
+================================================================================
+B3. STATUS CODE CHECK
+================================================================================
+$ curl -s -o /dev/null -w "%{http_code}\n" https://api.github.com/users/Abhinav-Pal-3005
+200
+
+$ curl -s -o /dev/null -w "%{http_code}\n" https://api.github.com/users/Abhinav-Pal-3005-typo
+404
+
+================================================================================
+RESULT
+================================================================================
+GitHub profile JSON saved:      API/github_profile.json
+Extracted fields saved:         API/github_profile_summary.txt
+JSONPlaceholder posts saved:    API/sample_posts.json
+Post count saved:               API/posts_count.txt
+Summary written:                API/api_summary.md
