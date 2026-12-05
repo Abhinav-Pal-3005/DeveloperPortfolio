@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhinav Pal — Developer Portfolio</title>
+<style>
+  :root {
+    --navy: #102a43;
+    --blue: #1f6feb;
+    --sky: #dbeafe;
+    --ink: #1f2933;
+    --muted: #52606d;
+    --line: #d9e2ec;
+    --paper: #ffffff;
+    --wash: #f5f8fc;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--wash);
+    line-height: 1.65;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  header {
+    background: linear-gradient(135deg, #0b1f33 0%, #123b63 55%, #1f6feb 100%);
+    color: #fff;
+    padding: 64px 0 56px;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  h1 { font-size: clamp(2.1rem, 5vw, 3.2rem); line-height: 1.1; margin: 0 0 10px; }
+  .subtitle { font-size: 1.1rem; color: #dbeafe; max-width: 680px; margin: 0 0 22px; }
+  .header-meta { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 0.95rem; color: #e6f0ff; }
+  .header-meta a { color: #fff; border-bottom: 1px solid rgba(255,255,255,0.45); }
+  nav {
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
+  nav .wrap { display: flex; gap: 20px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; }
+  nav a { color: var(--muted); font-size: 0.9rem; font-weight: 600; white-space: nowrap; }
+  nav a:hover { color: var(--blue); text-decoration: none; }
+  section { padding: 48px 0 8px; }
+  h2 {
+    font-size: 1.45rem;
+    color: var(--navy);
+    margin: 0 0 18px;
+    padding-left: 14px;
+    border-left: 5px solid var(--blue);
+  }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 26px 28px;
+    box-shadow: 0 8px 24px rgba(16, 42, 67, 0.05);
+  }
+  .about p { margin: 0 0 12px; }
+  .about p:last-child { margin-bottom: 0; }
+  .badges { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 4px; }
+  .badge {
+    display: inline-block;
+    background: var(--sky);
+    color: #123b63;
+    border: 1px solid #bfdbfe;
+    border-radius: 999px;
+    padding: 6px 13px;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .project h3 { margin: 0 0 8px; color: var(--navy); font-size: 1.12rem; }
+  .project p { margin: 0 0 14px; color: var(--muted); }
+  .project .links { display: flex; gap: 14px; font-weight: 600; font-size: 0.92rem; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .contact-list { list-style: none; padding: 0; margin: 0; }
+  .contact-list li { margin-bottom: 10px; }
+  .contact-list strong { display: inline-block; min-width: 92px; color: var(--navy); }
+  footer {
+    margin-top: 56px;
+    padding: 28px 0 40px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .note { color: var(--muted); font-size: 0.92rem; }
+  @media (max-width: 720px) {
+    header { padding: 48px 0 40px; }
+    .two-col { grid-template-columns: 1fr; }
+    section { padding-top: 38px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">CSE103 · Developer Ecosystem Portfolio</span>
+    <h1>Abhinav Pal</h1>
+    <p class="subtitle">
+      B.Tech Computer Science and Engineering student at K.R. Mangalam University,
+      building practical skills in Linux, Python, shell scripting, Git/GitHub, and web development.
+    </p>
+    <div class="header-meta">
+      <span><strong>University:</strong> K.R. Mangalam University, Gurugram</span>
+      <span><strong>Batch:</strong> 2026–2030</span>
+      <span><strong>GitHub:</strong> <a href="https://github.com/Abhinav-Pal-3005">Abhinav-Pal-3005</a></span>
+      <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/abhinav-pal-5b8803430">abhinav-pal-5b8803430</a></span>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="Portfolio/learning_roadmap.md">Roadmap</a>
+    <a href="Portfolio/resume.pdf">Resume</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card about">
+      <p>
+        I am a first-year B.Tech Computer Science and Engineering student at
+        K.R. Mangalam University with a strong interest in how software, operating
+        systems, and the web fit together. My current focus is on the fundamentals:
+        Linux command-line workflows, Bash automation, Python, Git and GitHub,
+        REST APIs, and clean Markdown documentation.
+      </p>
+      <p>
+        I learn best by building. This portfolio is the capstone for CSE103 and
+        brings together four connected pieces of work: a documented Linux system
+        profile, two working automation scripts, a GitHub API exercise, and a
+        career-facing portfolio layer. My near-term goal is to contribute to
+        real-world projects and secure a software development internship where I
+        can keep learning from experienced engineers.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <div class="badges">
+        <span class="badge">Python</span>
+        <span class="badge">Bash / Shell Scripting</span>
+        <span class="badge">Linux / Unix</span>
+        <span class="badge">Git</span>
+        <span class="badge">GitHub</span>
+        <span class="badge">REST APIs</span>
+        <span class="badge">curl &amp; jq</span>
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript</span>
+        <span class="badge">TypeScript</span>
+        <span class="badge">Markdown</span>
+        <span class="badge">VS Code</span>
+        <span class="badge">GitHub Pages</span>
+      </div>
+      <p class="note" style="margin:18px 0 0;">
+        Currently strengthening: data structures, SQL, React, Node.js, and Docker.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+
+      <article class="card project">
+        <h3>DeveloperPortfolio</h3>
+        <p>
+          The CSE103 capstone repository. It contains a Linux system profile and
+          command outputs, <code>sysinfo.sh</code> and <code>backup.sh</code>,
+          GitHub and JSONPlaceholder API evidence, a technical resume, a
+          semester-wise learning roadmap, and this GitHub Pages website.
+        </p>
+        <div class="links">
+          <a href="https://github.com/Abhinav-Pal-3005/DeveloperPortfolio">GitHub repository</a>
+          <a href="https://abhinav-pal-3005.github.io/DeveloperPortfolio/">Live site</a>
+        </div>
+      </article>
+
+      <article class="card project">
+        <h3>Money Fire Drill</h3>
+        <p>
+          An interactive anti-scam awareness web application with sandboxed scam
+          simulation drills, real-world fraud case studies, and step-by-step
+          response guides. Built with TypeScript, HTML, and CSS during an AI
+          hackathon.
+        </p>
+        <div class="links">
+          <a href="https://github.com/Abhinav-Pal-3005/Money-Fire-Drill">GitHub repository</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="two-col">
+      <div class="card">
+        <ul class="contact-list">
+          <li><strong>GitHub</strong> <a href="https://github.com/Abhinav-Pal-3005">github.com/Abhinav-Pal-3005</a></li>
+          <li><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/abhinav-pal-5b8803430">linkedin.com/in/abhinav-pal-5b8803430</a></li>
+          <li><strong>Email</strong> <a href="mailto:abhinavpal3005@gmail.com">abhinavpal3005@gmail.com</a></li>
+          <li><strong>Location</strong> South Delhi, Delhi, India</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p style="margin-top:0;">
+          I am open to internships, open-source collaboration, and student
+          projects related to Python, Linux, web development, and developer tooling.
+        </p>
+        <p class="note" style="margin-bottom:0;">
+          The fastest way to reach me is by email or a LinkedIn message.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Abhinav Pal · Built for CSE103 · Hosted with GitHub Pages.</p>
+  </div>
+</footer>
+
+</body>
+</html>
